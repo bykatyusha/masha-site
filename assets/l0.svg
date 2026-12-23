@@ -1,0 +1,67 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1545.85" height="1028" viewBox="0 0 1545.85 1028" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="L0 &#194;&#183; &#208;&#157;&#208;&#181;&#208;&#177;&#208;&#190; &#208;&#184; &#208;&#177;&#208;&#190;&#208;&#186;&#208;&#181; &#194;&#183; &#208;&#179;&#208;&#187;&#209;&#131;&#208;&#177;&#208;&#184;&#208;&#189;&#208;&#176; 0.1">
+<rect id="Sky" x="16.1538" y="88" width="1520" height="760" fill="url(#paint0_linear_0_74)"/>
+<g id="Bokeh" filter="url(#filter0_f_0_74)">
+<circle cx="203.846" cy="194" r="180" fill="#FF8C38" fill-opacity="0.55"/>
+</g>
+<g id="Bokeh_2" filter="url(#filter1_f_0_74)">
+<circle cx="1256.15" cy="188.5" r="150" fill="#FF8C38" fill-opacity="0.5"/>
+</g>
+<g id="Bokeh_3" filter="url(#filter2_f_0_74)">
+<circle cx="850" cy="276.5" r="90" fill="#FF8C38" fill-opacity="0.45"/>
+</g>
+<g id="Bokeh_4" filter="url(#filter3_f_0_74)">
+<circle cx="1403.85" cy="419.5" r="130" fill="#FF8C38" fill-opacity="0.45"/>
+</g>
+<g id="Bokeh_5" filter="url(#filter4_f_0_74)">
+<circle cx="130" cy="469" r="120" fill="#FF8C38" fill-opacity="0.4"/>
+</g>
+<g id="Bokeh_6" filter="url(#filter5_f_0_74)">
+<circle cx="517.692" cy="529.5" r="70" fill="#FF8C38" fill-opacity="0.4"/>
+</g>
+<g id="Bokeh_7" filter="url(#filter6_f_0_74)">
+<circle cx="1403.85" cy="617.5" r="90" fill="#FF8C38" fill-opacity="0.35"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_74" x="9.84615" y="0" width="388" height="388" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="7" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<filter id="filter1_f_0_74" x="1094.15" y="26.5" width="324" height="324" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="6" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<filter id="filter2_f_0_74" x="752" y="178.5" width="196" height="196" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<filter id="filter3_f_0_74" x="1261.85" y="277.5" width="284" height="284" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="6" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<filter id="filter4_f_0_74" x="0" y="339" width="260" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<filter id="filter5_f_0_74" x="441.692" y="453.5" width="152" height="152" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<filter id="filter6_f_0_74" x="1305.85" y="519.5" width="196" height="196" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4" result="effect1_foregroundBlur_0_74"/>
+</filter>
+<linearGradient id="paint0_linear_0_74" x1="776.154" y1="88" x2="776.154" y2="848" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DB1A21"/>
+<stop offset="1" stop-color="#C7141A"/>
+</linearGradient>
+</defs>
+</svg>

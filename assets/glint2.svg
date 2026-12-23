@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="181.125" height="181.125" viewBox="0 0 181.125 181.125" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Glint" opacity="0.9">
+<g id="Star" filter="url(#filter0_f_0_123)">
+<path d="M90.5625 3.9375L93.546 83.3597L151.816 29.3094L97.7653 87.579L177.187 90.5625L97.7653 93.546L151.816 151.816L93.546 97.7653L90.5625 177.187L87.579 97.7653L29.3094 151.816L83.3597 93.546L3.9375 90.5625L83.3597 87.579L29.3094 29.3094L87.579 83.3597L90.5625 3.9375Z" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_123" x="0" y="0" width="181.125" height="181.125" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.96875" result="effect1_foregroundBlur_0_123"/>
+</filter>
+</defs>
+</svg>

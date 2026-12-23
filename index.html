@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>С наступающим, Маша!</title>
+<meta name="description" content="Тебе пришло письмо. Собери 5 новогодних марок — и подарок откроется.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#db1a21">
+<link rel="icon" href="assets/whale.webp">
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <main id="splash" aria-label="Новогоднее письмо"></main>
+  <main id="game" hidden>
+    <div class="bokeh" aria-hidden="true"></div>
+    <canvas id="flakes" aria-hidden="true"></canvas>
+    <div class="frame">
+      <div class="objs back" id="objsBack" aria-hidden="true"></div>
+      <header class="topbar">
+        <button class="back-btn" id="backBtn" aria-label="Назад"><img src="assets/chevron.svg" alt=""></button>
+        <div class="progress" id="progress" role="status"></div>
+      </header>
+      <div class="heading" id="heading"></div>
+      <section class="sheet" id="sheet"></section>
+      <div class="objs front" id="objsFront" aria-hidden="true"></div>
+    </div>
+    <div id="award" hidden></div>
+  </main>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="content.js"></script>
+<script src="scene.js"></script>
+<script src="games.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

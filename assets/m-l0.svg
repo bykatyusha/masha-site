@@ -1,0 +1,67 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="506" height="888" viewBox="0 0 506 888" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="L0 &#194;&#183; &#208;&#157;&#208;&#181;&#208;&#177;&#208;&#190; &#208;&#184; &#208;&#177;&#208;&#190;&#208;&#186;&#208;&#181; &#194;&#183; &#208;&#179;&#208;&#187;&#209;&#131;&#208;&#177;&#208;&#184;&#208;&#189;&#208;&#176; 0.1">
+<rect id="Sky" x="24" y="4" width="470" height="680" fill="url(#paint0_linear_0_72)"/>
+<g id="Bokeh" filter="url(#filter0_f_0_72)">
+<circle cx="104" cy="104" r="90" fill="#FF8C38" fill-opacity="0.55"/>
+</g>
+<g id="Bokeh_2" filter="url(#filter1_f_0_72)">
+<circle cx="389" cy="99" r="75" fill="#FF8C38" fill-opacity="0.5"/>
+</g>
+<g id="Bokeh_3" filter="url(#filter2_f_0_72)">
+<circle cx="279" cy="179" r="45" fill="#FF8C38" fill-opacity="0.45"/>
+</g>
+<g id="Bokeh_4" filter="url(#filter3_f_0_72)">
+<circle cx="429" cy="309" r="65" fill="#FF8C38" fill-opacity="0.45"/>
+</g>
+<g id="Bokeh_5" filter="url(#filter4_f_0_72)">
+<circle cx="84" cy="354" r="60" fill="#FF8C38" fill-opacity="0.4"/>
+</g>
+<g id="Bokeh_6" filter="url(#filter5_f_0_72)">
+<circle cx="189" cy="409" r="35" fill="#FF8C38" fill-opacity="0.4"/>
+</g>
+<g id="Bokeh_7" filter="url(#filter6_f_0_72)">
+<circle cx="429" cy="489" r="45" fill="#FF8C38" fill-opacity="0.35"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_72" x="0" y="0" width="208" height="208" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="7" result="effect1_foregroundBlur_0_72"/>
+</filter>
+<filter id="filter1_f_0_72" x="302" y="12" width="174" height="174" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="6" result="effect1_foregroundBlur_0_72"/>
+</filter>
+<filter id="filter2_f_0_72" x="226" y="126" width="106" height="106" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4" result="effect1_foregroundBlur_0_72"/>
+</filter>
+<filter id="filter3_f_0_72" x="352" y="232" width="154" height="154" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="6" result="effect1_foregroundBlur_0_72"/>
+</filter>
+<filter id="filter4_f_0_72" x="14" y="284" width="140" height="140" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5" result="effect1_foregroundBlur_0_72"/>
+</filter>
+<filter id="filter5_f_0_72" x="148" y="368" width="82" height="82" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3" result="effect1_foregroundBlur_0_72"/>
+</filter>
+<filter id="filter6_f_0_72" x="376" y="436" width="106" height="106" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4" result="effect1_foregroundBlur_0_72"/>
+</filter>
+<linearGradient id="paint0_linear_0_72" x1="259" y1="4" x2="259" y2="684" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DB1A21"/>
+<stop offset="1" stop-color="#C7141A"/>
+</linearGradient>
+</defs>
+</svg>
